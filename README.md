@@ -3,6 +3,8 @@
 
 # RNEI maker
 
+[![release](https://img.shields.io/github/v/release/CasualArclamp/RNEI-Maker?logo=github&label=release)](https://github.com/CasualArclamp/RNEI-Maker/releases/latest) [![downloads](https://img.shields.io/github/downloads/CasualArclamp/RNEI-Maker/total?logo=github&label=downloads)](https://github.com/CasualArclamp/RNEI-Maker/releases)
+
 If this software is useful to you, please think about a [donation through PayPal](https://www.paypal.me/Arclamp).
 
 RNEI maker puts a radiogram page, its pictures and the transmit settings into one
@@ -24,7 +26,11 @@ carousel: pass 1 of all files, then pass 2. This program does not transmit.
 
 ## Get it
 
-Build it with Rust 1.100 or later:
+Download `rnei-maker-vX.exe` from the [latest release](https://github.com/CasualArclamp/RNEI-Maker/releases/latest).
+It runs on 64-bit Windows 10 and 11 and needs nothing installed. Rename it
+`rnei-maker.exe` and put it beside `dechamdrm-gui.exe`, so that DecHAMDRM finds it.
+
+Or build it with Rust 1.100 or later:
 
 ```
 cargo run --release -- docs/radiogram/RNEI-demo.html
