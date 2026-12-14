@@ -1,0 +1,9 @@
+# made by CasualArclamp
+/target
+# Portable builds; the exes go on GitHub releases.
+/exe/*.exe
+# Made from a page: not kept in the repository.
+*.rnei
+*.wav
+# Notes for Claude Code sessions: local only
+CLAUDE.md
